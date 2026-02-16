@@ -14,6 +14,7 @@ Generate a personalized "Spotify Wrapped"-style summary of your Jules usage.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Bun](https://img.shields.io/badge/Bun-%23000000.svg?logo=bun&logoColor=white)](https://bun.sh)
+[![Built with Jules](https://img.shields.io/badge/Built%20with-Jules-715cd7)](https://jules.google)
 
 <img src="./assets/images/demo-wrapped.png" alt="Jules Wrapped Example" width="600" />
 
